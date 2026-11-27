@@ -12,6 +12,6 @@ renderContentOn: html
 				id: 'main';
 				class: 'row';
 				with: [ 
-					html render: self bodyComponent.  
+					html render: self bodyComponent.
 				].
 		].

@@ -4,6 +4,7 @@ renderContentOn: html
 	html div 
 		id: 'summary-data-container';
 			class: 'container';
+			style: 'margin-top:15px;';
 			with: [
 				html div 
 					class: 'col s12';
@@ -18,6 +19,7 @@ renderContentOn: html
 					].
 				html div 
 					class: 'col s12';
+					style: 'margin-top:15px;';
 					with: [  
 						html heading level: 4;
 							style: 'font-weight:300';
@@ -29,6 +31,7 @@ renderContentOn: html
 					]. 
 				html div 
 					class: 'col s12';
+					style: 'margin-top:35px;';
 					with: [  
 						html table 
 							id: 'summary-table';

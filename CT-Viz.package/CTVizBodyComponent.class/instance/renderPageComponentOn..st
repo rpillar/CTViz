@@ -14,7 +14,7 @@ renderPageComponentOn: html
 				with: [ 
 					html div						
 						class: 'col s12 messageComponent';
-						style: 'margin-top: 30px;';
+						style: 'padding-top:15px;';
 						with: [
 							html render: self messageComponent.
 						].

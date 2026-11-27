@@ -4,6 +4,7 @@ renderContentOn: html
 	"home - initial file load page"	
 	html div
 		id: 'ctviz-body';
+		class: 'container';
 		with: [  
 			html div 
 				class: 'container file-load-page';

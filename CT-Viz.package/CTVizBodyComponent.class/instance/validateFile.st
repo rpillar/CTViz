@@ -2,7 +2,7 @@ file validation
 validateFile
 
 	| file |
-
+	
 	"validate"
 	( self fileName = '' ) ifTrue: [ 
 		^ 'File has not been entered - please correct' 
